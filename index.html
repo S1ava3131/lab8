@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №8 - Вариант 16</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Лабораторная работа №8</h1>
+            <div class="date-info" id="currentDate"></div>
+        </header>
+
+        <nav class="task-nav">
+            <button class="task-btn active" onclick="showTask(1)">Задание 1</button>
+            <button class="task-btn" onclick="showTask(2)">Задание 2</button>
+        </nav>
+
+        <!-- Задание 1 -->
+        <div id="task1" class="task-content active">
+            <h2>Задание 1: Анализ последовательности чисел</h2>
+            <p>Введите 10 вещественных чисел для анализа изменения знаков</p>
+            
+            <div class="input-section">
+                <label for="numbersInput">Введите 10 чисел через пробел:</label>
+                <input type="text" id="numbersInput" placeholder="Например: 1 -2 3.5 -4 0 6 -7 8.2 -9 10">
+                <button onclick="analyzeSequence()">Анализировать</button>
+            </div>
+
+            <div class="result-section">
+                <h3>Результат:</h3>
+                <div id="result1" class="result-box">
+                    <p>Здесь будет отображен результат анализа</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Задание 2 -->
+        <div id="task2" class="task-content">
+            <h2>Задание 2: Объект "Млекопитающее"</h2>
+            <p>Создание и отображение 10 экземпляров объекта "Млекопитающее"</p>
+            
+            <button onclick="createMammals()">Создать млекопитающих</button>
+            
+            <div class="result-section">
+                <h3>Список млекопитающих:</h3>
+                <div id="result2" class="result-box">
+                    <p>Нажмите кнопку для создания объектов</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
